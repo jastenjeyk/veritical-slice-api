@@ -16,5 +16,3 @@ public sealed class AppDbContextFactory : IDesignTimeDbContextFactory<AppDbConte
         return new AppDbContext(options);
     }
 }
-
-
